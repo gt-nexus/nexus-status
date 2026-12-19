@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/portal.nexus.gatech.edu.ico",
     "slug": "nexus-portal",
     "status": "up",
-    "uptime": "99.88%",
+    "uptime": "99.89%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.88%",
-    "time": 352,
-    "timeDay": 319,
-    "timeWeek": 373,
+    "uptimeYear": "99.89%",
+    "time": 348,
+    "timeDay": 164,
+    "timeWeek": 353,
     "timeMonth": 351,
-    "timeYear": 352,
+    "timeYear": 348,
     "dailyMinutesDown": {
       "2026-11-11": 64
     }
