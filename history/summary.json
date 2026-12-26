@@ -4,20 +4,21 @@
     "url": "https://portal.nexus.gatech.edu",
     "icon": "https://icons.duckduckgo.com/ip3/portal.nexus.gatech.edu.ico",
     "slug": "nexus-portal",
-    "status": "up",
+    "status": "down",
     "uptime": "99.04%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "94.28%",
     "uptimeMonth": "98.68%",
     "uptimeYear": "99.04%",
     "time": 356,
     "timeDay": 211,
     "timeWeek": 401,
-    "timeMonth": 361,
+    "timeMonth": 368,
     "timeYear": 356,
     "dailyMinutesDown": {
       "2026-11-11": 64,
-      "2026-12-21": 576
+      "2026-12-21": 576,
+      "2026-12-26": 0
     }
   }
 ]
